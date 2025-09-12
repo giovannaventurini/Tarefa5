@@ -1,136 +1,245 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-br">
 <head>
-    <title>Faculdade Exemplo</title>
     <meta charset="UTF-8">
+    <title>Guia para o seu futuro!</title>
+    <meta name="description" content="Dê o primeiro passo para o seu grande futuro em nossa faculdade!">
+    <link rel="canonical" href="https://www.faculdadeexemplo.com/">
+    <link rel="icon" href="Imagens/logo.png" type="image/png">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <style>
         body {
             margin: 0;
             padding: 0;
-            font-family: Arial, sans-serif;
-            background: #f5f5f5;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            background: linear-gradient(95deg, #dd8112, #02145dda)
+            
+            
+        }
+        hr{
+            border: none;
+        }
+        header h1{
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 50px;
+            text-shadow: #000000 0 4px;
         }
         header, nav, main, footer {
-            padding: 20px;
+            padding: 15px;
+            
         }
         header {
-            background: #004080;
+            background: #002f5e;
             color: white;
+            font-size: 20px;
         }
         nav {
-            background: #0066cc;
+            background: #00468b;
+            text-shadow: #000000 0 2px;
+            font-size: 20px;
+        
+        }
+        .navbar{
+            display: flex;
+            justify-content: center;
+            gap: 100px;
         }
         nav a {
             color: white;
             margin-right: 15px;
             text-decoration: none;
+            transition: all 0.5 ease;
+            
+        }
+        
+        .faculdade_img{
+            font-size: 500px;
         }
         .banner {
-            background: gray;
-            height: 200px;
+            background-image: url(Imagens/Faculdade_exemplo.gemini.png);
+            background-size: cover;
+            background-position: center;
+            position:relative;
+            height: 450px;
             text-align: center;
             color: white;
+            text-shadow: #04267d 0 3px;
+            font-family:'Times New Roman', Times, serif;
+            font-size: 30px;
             display: flex;
+            flex-direction: column;
             justify-content: center;
             align-items: center;
         }
+        .banner h2{
+            font-family:Georgia, 'Times New Roman', Times, serif;
+            text-shadow: #04267d 0 5px; ;
+            font-size: 70px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        h2{
+            font-weight: bold;
+            text-shadow: #004080 0 1px;
+            font-size: 30px;
+        }
+        .listas li{
+            
+            padding: 5px;
+        }
         section {
-            margin: 20px 0;
-            background: white;
+            margin: 20px ;
+            background: #ebebeb;
             padding: 15px;
-            border: 1px solid #ddd;
+            border: 1px solid #002071;
+            border-radius: 10px;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            
+        }
+        section img{
+            display: block;
+            margin: 0 auto;
+            margin-bottom: 20px;
+            border-radius: 20px;
+            border: solid #001740 5px;
+        }
+    
+        section div{
+            display: flex;
+            gap: 10px;
+            
+        }
+        section p{
+            font-size: 20px;
+            font-weight: bold;
         }
         footer {
-            background: #222;
+            background: #002f5e;
             color: white;
             text-align: center;
+            font-weight: bold;
+        }
+        footer nav{
+            background: #002f5e;
+        
+        }
+        nav ul li{
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            gap: 80px;
+
         }
     </style>
 </head>
 <body>
-
 <header>
-    <h1>Faculdade Exemplo</h1>
-    <p>Transformando conhecimento em futuro</p>
+     <h1>Faculdade Exemplo</h1>
+    <p style="text-shadow: #000000 0 3px;">Aqui Transformamos conhecimento em futuro, trazendo inovacões e práticas condizentes com o mercado de trabalho atual! Venha fazer parte da melhor instituição para o seu futuro!</p>
     <!-- Comentário 1 (SEO): Ausência de meta description prejudica a indexação e o CTR nos buscadores -->
 </header>
 
 <nav>
-    <a href="index.html">Início</a>
-    <a href="cursos.html">Cursos</a>
-    <a href="sobre.html">Sobre</a>
-    <a href="contato.html">Contato</a>
+        <div class="navbar">
+            <a href="index.html">Início</a>
+            <a href="cursos.html">Nossos Cursos</a>
+            <a href="sobre.html">Sobre a instituição</a>
+            <a href="contato.html">Entre em contato</a>
+        </div>
     <!-- Comentário 2 (SEO): Links usam âncoras genéricas; textos âncora otimizados ajudam no ranqueamento -->
 </nav>
 
 <div class="banner">
-    <h2>Bem-vindo à nossa instituição</h2>
+    <p>Bem-vindo à nossa instituição</p>
+    <h2>Faculdade Exemplo</h2>
 </div>
 
 <main>
     <section>
         <h2>Quem Somos</h2>
-        <p>A Faculdade Exemplo é uma instituição fictícia dedicada à formação de profissionais preparados para os desafios do mercado.</p>
-        <p>Nossa missão é oferecer educação de qualidade e transformar a vida de nossos alunos.</p>
+        <p>A Faculdade Exemplo é uma instituição de ensino superior focada em preparar alunos para o mercado de trabalho moderno.</p>
+        <p>Nossa missão é oferecer graduação de qualidade, promovendo pesquisa e inovação, para formar profissionais completos.</p>
+
         <!-- Comentário 3 (SEO): Conteúdo não possui palavras-chave estratégicas relacionadas a "faculdade" e "ensino superior" -->
     </section>
 
     <section>
-        <h2>Nossos Cursos</h2>
-        <ul>
-            <li>Administração</li>
-            <li>Ciência da Computação</li>
-            <li>Direito</li>
-            <li>Engenharia Civil</li>
-            <li>Medicina</li>
+            <h2>Nossos Cursos</h2>
+        <ul class="listas">
+            <li><a href="curso-administracao.html">Curso de Administração</a></li>
+            <li><a href="curso-ciencia-computacao.html">Curso de Ciência da Computação</a></li>
+            <li><a href="curso-direito.html">Curso de Direito</a></li>
+            <li><a href="curso-engenharia-civil.html">Curso de Engenharia Civil</a></li>
+            <li><a href="curso-medicina.html">Curso de Medicina</a></li>
+
         </ul>
         <!-- Comentário 4 (SEO): Lista de cursos não possui links internos, reduzindo a interligação e relevância interna -->
     </section>
 
     <section>
         <h2>Infraestrutura</h2>
-        <img src="campus.jpg">
+                <div>
+                    <img src="Imagens/biblioteca.img.png" alt="Nossa Infraestrutura é de excelência" height="500px" width="850px">
+                    <img src="Imagens/lab.png" alt="Temos laboratórios de ponta" height="500px" width="850px">
+                </div>
         <p>Nosso campus conta com biblioteca, laboratórios modernos e áreas de convivência.</p>
         <p>Estamos sempre investindo em tecnologia e inovação.</p>
         <!-- Comentário 5 (SEO): Imagem sem atributo alt não contribui para SEO em buscas por imagens -->
     </section>
+    
 
     <section>
         <h2>Corpo Docente</h2>
-        <p>Contamos com professores altamente qualificados, mestres e doutores em suas áreas.</p>
-        <p>O corpo docente é composto por profissionais atuantes no mercado e com ampla experiência acadêmica.</p>
+        <p>Nosso corpo docente é formado por mestres e doutores em áreas como Administração, Direito, Computação, Engenharia Civil e Medicina.</p>
+        <p>Os professores da Faculdade Exemplo atuam no mercado e desenvolvem pesquisas acadêmicas em inovação, tecnologia e saúde.</p>
+
         <!-- Comentário 6 (SEO): Não há conteúdo rico em palavras-chave sobre especializações ou áreas de pesquisa -->
     </section>
 
     <section>
         <h2>Notícias Recentes</h2>
-        <article>
-            <h3>Semana Acadêmica 2025</h3>
-            <p>A Faculdade Exemplo realizou sua tradicional Semana Acadêmica com palestras e workshops.</p>
+        <article itemscope itemtype="https://schema.org/NewsArticle">
+            <h3 itemprop="headline">Semana Acadêmica 2025</h3>
+            <p itemprop="description">A Faculdade Exemplo realizou sua tradicional Semana Acadêmica com palestras e workshops.</p>
+            <meta itemprop="datePublished" content="2025-09-09">
+            <meta itemprop="author" content="Faculdade exemplo">
+            <meta itemprop="publisher" content="Faculdade exemplo">
         </article>
         <article>
-            <h3>Parceria Internacional</h3>
-            <p>Firmamos acordo com universidades estrangeiras para intercâmbio de alunos.</p>
+        <article itemscope itemtype="https://schema.org/NewsArticle">
+            <h3 itemprop="headline">Parceria Internacional</h3>
+            <p itemprop="description">Firmamos acordo com universidades estrangeiras para intercâmbio de alunos.</p>
+            <meta itemprop="datePublished" content="2025-09-09">
+            <meta itemprop="author" content="Faculdade exemplo">
+            <meta itemprop="publisher" content="Faculdade exemplo">
         </article>
         <!-- Comentário 7 (SEO): Notícias não possuem marcação estruturada (Schema.org) para artigos -->
     </section>
 
-    <section>
+    <section itemscope itemtype="https://schema.org/review">
         <h2>Depoimentos</h2>
         <blockquote>
-            <p>"A Faculdade Exemplo mudou minha vida. Hoje atuo em uma grande empresa graças à formação recebida."</p>
-            <footer>- Ex-Aluno</footer>
+            <p itemprop="reviewBody">"A Faculdade Exemplo mudou minha vida. Hoje atuo em uma grande empresa graças à formação recebida."</p>
+            <footer itemprop="author">- Pedro Henrique - Ex-Aluno</footer>
+            <meta itemprop="datePublished" content="2025-09-09">
+            <meta itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+             <meta itemprop="ratingValue" content="5">
+            <meta itemprop="bestRating" content="5">
         </blockquote>
         <blockquote>
-            <p>"Professores qualificados e ótima estrutura. Recomendo a todos."</p>
-            <footer>- Aluna</footer>
+            <p itemprop="reviewBody">"Professores qualificados e ótima estrutura. Recomendo a todos."</p>
+            <footer itemprop="author">- Maria Eduarda - Aluna</footer>
+            <meta itemprop="datePublished" content="2025-09-09">
+            <meta itemprop="reviewRating" content="5">
         </blockquote>
         <!-- Comentário 8 (SEO): Depoimentos não possuem dados estruturados (review schema) para melhorar destaque no Google -->
     </section>
 
     <section>
         <h2>Fale Conosco</h2>
-        <form>
+            <form action="obrigado.html" method="get">
             <label>Nome:</label><br>
             <input type="text" name="nome"><br><br>
             <label>Email:</label><br>
@@ -146,8 +255,19 @@
     <p>&copy; 2025 Faculdade Exemplo - Todos os direitos reservados</p>
     <p>Endereço: Rua da Educação, 123 - Cidade Exemplo</p>
     <p>Telefone: (00) 1234-5678</p>
+    <nav>
+        <ul>
+            <li><a href="sitemap.xml">Mapa do Site</a></li>
+            <li><a href="politica-privacidade.html">Política de Privacidade da Faculdade Exemplo</a></li>
+            <li><a href="https://www.instagram.com/faculdadeexemplo" target="_blank">Instagram Oficial</a></li>
+            <li><a href="https://www.facebook.com/faculdadeexemplo" target="_blank">Facebook Oficial</a></li>
+        </ul>
+</nav>
+
+    
     <!-- Comentário 10 (SEO): Rodapé não contém links para sitemap, política de privacidade e redes sociais otimizadas -->
 </footer>
 
 </body>
 </html>
+
